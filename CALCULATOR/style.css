@@ -1,0 +1,60 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+html,body{
+    height: 100%;
+    background-color:rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate( -50% -50%);
+}
+.calculator{
+    width: 300px;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 5px;
+    border: 5px solid black;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+.display{
+    width: 100%;
+    height: 50px;
+    text-align: end;
+    border-radius: 5px;
+    border: 0px solid white;
+    font-size: 35px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+}
+.num button{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    color: rgb(0, 0, 0);
+    font-size: 35px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(-50% -50%);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+}
+
+.num div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#method{
+    background-color: orange;
+
+}
+button:hover{
+ background-color: darkgray;
+}
+#method:hover{
+    background-color: darkgrey;
+}
