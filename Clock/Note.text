@@ -1,0 +1,17 @@
+const time = document.getElementById("time"); // Target the element which we want to change
+//create a function to update the time  in very second.
+function updateClock() {    // function with function name
+    const now = new Date();  //create a new date object to get the cureent time
+    let hours = now.getHours();  ///get the hours from the date object
+    const minutes = String(now.getMinutes()).padStart(2, "0"); //get minutes from the date object
+    const seconds = String(now.getSeconds()).padStart(2, "0"); //get seconds from the date object
+    let ampm = hours >= 12 ? "PM" : "AM";   //ternari opertor to determine if it is AM or PM
+    hours = hours % 12;  //convert 24 hours fromate to 12 hours format
+    if (hours === 0) {  //if hours is 0 then set it is 12
+        hours = 12;
+    }
+    hours = String(hours).padStart(2, "0");
+    time.textContent = `${hours}:${minutes}:${seconds} ${ampm}`;
+}
+updateClock();  // function call to update the clock
+setInterval(updateClock, 1000);  // setinterval for how much
